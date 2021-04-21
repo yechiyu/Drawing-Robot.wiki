@@ -1,0 +1,1 @@
+Real-time embedded drawing robot implemented by C ++, with front-end Ajax dynamic interface through Socket PHP and C ++ communication can control the drawing, pause and movement of the robot and other functions.
